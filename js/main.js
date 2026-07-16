@@ -73,7 +73,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
   }), { threshold: 0.15 });
   document.querySelectorAll(
     '.sourcing-grid li, .sig-photo, .sig-card, .review-card, .event-card, ' +
-    '.timeline-track li, .visit-card, .vibe-strip li, .story-photo, .journey-strip figure'
+    '.timeline-track li, .visit-card, .vibe-strip li, .story-photo, .journey-strip figure, .product-card'
   ).forEach(el => { el.classList.add('reveal'); io.observe(el); });
 }
 
